@@ -1,0 +1,31 @@
+# Git Commands to Push to GitHub Repository
+
+# 1. Initialize git repository (if not already done)
+git init
+
+# 2. Add the remote repository
+git remote add origin https://github.com/Ankit-06679/excel_scrape.git
+
+# 3. Add all files to staging
+git add .
+
+# 4. Commit the files
+git commit -m "Initial commit: Pharmaceutical Financial Scraper with USD conversion
+
+- Added global pharma scraper for 11 companies (Teva, Viatris, Sun Pharma, Amgen, Pfizer, Dr. Reddy's, Aurobindo, Fresenius Kabi, STADA, Cipla, Sandoz)
+- Added Indian pharma scraper for top 5 companies
+- Implemented currency conversion to USD (EUR, INR, CHF to USD)
+- Created comprehensive Excel export with separate Income Statement and Balance Sheet
+- Added EBITDA to income statement structure (9 line items total)
+- Included detailed documentation and setup guides
+- Professional Excel formatting with explanations and metadata"
+
+# 5. Push to GitHub
+git push -u origin main
+
+# Alternative if main branch doesn't exist, try master
+# git push -u origin master
+
+# 6. If you encounter issues with the default branch, create and switch to main
+git branch -M main
+git push -u origin main
